@@ -4,6 +4,12 @@ import { Command } from "./Command";
 
 export const TerminalPortfolio = () => {
 const [input, setInput] = useState("")
+const inputRef = useRef(null);
+const terminalRef = useRef(null)
+
+useEffect(()=> {
+ if(inputRef.current) inputRef.current.focus()
+})
 
     return(
         <>
